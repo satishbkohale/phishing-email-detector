@@ -175,6 +175,22 @@ The active model was trained on a multi-source corpus blending `Phishing_Email.c
 
 ![PhishGuard Held-Out Test Confusion Matrix](models/confusion_matrix.png)
 
+### Combined Micro-Averaged Total (`66,320` two-class emails)
+
+Across the held-out test set (`10,266`) plus blind `TREC_07` (`50,913`), `GPT` AI-generated phishing (`3,746`), and `infosec4tc` (`1,395`):
+
+| Overall Metric | Score |
+| --- | ---: |
+| **Accuracy** | **85.06%** (`56,409 / 66,320`) |
+| **Precision** | **94.01%** (`26,629 / 28,327`) |
+| **Recall** | **76.43%** (`26,629 / 34,842`) · **`78.29%`** incl. `Nigerian_Fraud` (`3,235`) |
+| **F1 Score** | **84.31%** |
+
+| | Predicted Safe (`0`) | Predicted Phishing (`1`) |
+| --- | ---: | ---: |
+| **Actual Safe (`0`)** | **29,780** (`TN`, 94.6%) | **1,698** (`FP`, 5.4%) |
+| **Actual Phishing (`1`)** | **8,213** (`FN`, 23.6%) | **26,629** (`TP`, 76.4%) |
+
 ### Additional Blind External Benchmarks (Zero Overlap with Training)
 
 To verify generalization beyond the training distribution, `v1.1.0` was also evaluated on two completely untouched datasets (`threshold = 0.25`):

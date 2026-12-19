@@ -124,6 +124,22 @@ Classification report (`v1.1.0` held-out test):
 #### Blind External Benchmark: `Nigerian_Fraud` (`n = 3,235`, scam-only, zero overlap)
 - **Scam recall:** **`98.39%`** (**`3,183 / 3,235`** caught; `52` missed)
 
+#### Combined Micro-Averaged Total (`66,320` two-class emails)
+
+Across the held-out test set (`10,266`) plus blind `TREC_07` (`50,913`), `GPT` AI-generated phishing (`3,746`), and `infosec4tc` (`1,395`):
+
+| Overall Metric | Score |
+| --- | ---: |
+| **Accuracy** | **85.06%** (`56,409 / 66,320`) |
+| **Precision** | **94.01%** (`26,629 / 28,327`) |
+| **Recall** | **76.43%** (`26,629 / 34,842`) · **`78.29%`** incl. `Nigerian_Fraud` (`3,235`) |
+| **F1 Score** | **84.31%** |
+
+| | Predicted Safe (`0`) | Predicted Phishing (`1`) |
+| --- | ---: | ---: |
+| **Actual Safe (`0`)** | **29,780** (`TN`, 94.6%) | **1,698** (`FP`, 5.4%) |
+| **Actual Phishing (`1`)** | **8,213** (`FN`, 23.6%) | **26,629** (`TP`, 76.4%) |
+
 ---
 
 ### B. Historical Comparison Across All Iterations
