@@ -143,6 +143,8 @@ Quick checks:
 
 ## Results (`v1.1.0`, from `models/metrics.json`)
 
+> For the full experiment history, every confusion matrix, adversarial stress tests, edge cases, and failure-to-fix breakdown, see **[RESULTS.md](RESULTS.md)**.
+
 The active model was trained on a multi-source corpus blending `Phishing_Email.csv` (`external_test.csv`), `CEAS_08`, and `Nazario`:
 
 - **Raw rows:** `59,369` (`16` nulls removed, `339` bodies truncated at `20,000` chars, `3` empty after cleaning removed)
