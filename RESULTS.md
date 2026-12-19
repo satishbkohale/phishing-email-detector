@@ -108,11 +108,11 @@ Classification report (`v1.1.0` held-out test):
 #### Blind External Benchmark: `TREC_07` (`n = 50,913`, zero overlap)
 | Metric | Value |
 | --- | ---: |
-| **Accuracy** | **83.38%** (`0.833756`) |
+| **Accuracy** | **83.38%** (`0.833834`) |
 | **Precision** | **95.99%** (`0.959865`) |
 | **Recall** | **72.02%** (`0.720189`) |
-| **F1 Score** | **82.29%** (`0.822927`) |
-| **ROC-AUC** | **0.9646** (`0.964602`) |
+| **F1 Score** | **82.29%** (`0.822931`) |
+| **ROC-AUC** | **0.9646** (`0.964581`) |
 
 | | Predicted Safe (`0`) | Predicted Phishing (`1`) |
 | --- | ---: | ---: |

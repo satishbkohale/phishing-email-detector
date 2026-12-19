@@ -33,24 +33,27 @@ No email text is ever logged, stored, or sent to any third-party cloud service.
 ```text
 phishing-email-detector/
 ├── README.md
+├── RESULTS.md                     # Full experiment report, stress tests & history
 ├── requirements.txt
 ├── .gitignore
 ├── data/
-│   ├── raw/                   # Raw CSV datasets (emails.csv, external_test.csv, ...)
-│   └── processed/             # Generated cleaned dataset & held-out test split
+│   ├── raw/                       # Raw CSV datasets (external_test, ceas_08, nazario, trec_07, nigerian, emails)
+│   └── processed/                 # Generated cleaned dataset & held-out test split
 ├── notebooks/
-│   └── eda.ipynb              # Class balance, text length, signal tokens, top words
+│   └── eda.ipynb                  # EDA on emails.csv (class balance, lengths, signal tokens, top words)
 ├── ml/
 │   ├── __init__.py
-│   ├── config.py              # Paths, seed, threshold, dataset specs, CV grid
-│   ├── preprocess.py          # Shared clean_text() used by training AND the API
-│   ├── train.py               # Build pipeline, 5-fold stratified CV, save model
-│   ├── evaluate.py            # Metrics, confusion matrix PNG, metrics.json
-│   └── predict.py             # Cached loader, predict(subject, body) -> dict
+│   ├── config.py                  # Paths, seed, threshold, dataset specs, CV grid
+│   ├── preprocess.py              # Shared clean_text() used by training AND the API
+│   ├── train.py                   # Build pipeline, 5-fold stratified CV, save model
+│   ├── evaluate.py                # Metrics, confusion matrix PNG, metrics.json
+│   └── predict.py                 # Cached loader, predict(subject, body) -> dict
 ├── models/
-│   ├── phishing_nb.joblib     # Generated trained pipeline
-│   ├── metrics.json           # Generated held-out evaluation metrics
-│   └── confusion_matrix.png   # Generated confusion matrix plot
+│   ├── phishing_nb.joblib         # Generated trained pipeline (gitignored, 116.78 MB)
+│   ├── metrics.json               # Held-out test metrics (v1.1.0)
+│   ├── confusion_matrix.png       # Held-out test confusion matrix plot
+│   ├── metrics_trec07.json        # Blind external TREC_07 benchmark metrics
+│   └── confusion_matrix_trec07.png # Blind external TREC_07 confusion matrix plot
 ├── backend/
 │   ├── __init__.py
 │   ├── main.py                # FastAPI app (/health, /predict)
