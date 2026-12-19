@@ -1,0 +1,88 @@
+{
+  "model_version": "1.1.0",
+  "threshold": 0.25,
+  "test_samples": 10266,
+  "accuracy": 0.98909,
+  "precision": 0.992715,
+  "recall": 0.983443,
+  "f1": 0.988057,
+  "roc_auc": 0.999266,
+  "confusion_matrix": {
+    "matrix": [
+      [
+        5521,
+        34
+      ],
+      [
+        78,
+        4633
+      ]
+    ],
+    "tn": 5521,
+    "fp": 34,
+    "fn": 78,
+    "tp": 4633
+  },
+  "classification_report": {
+    "safe": {
+      "precision": 0.9860689408823005,
+      "recall": 0.9938793879387939,
+      "f1-score": 0.9899587591895285,
+      "support": 5555.0
+    },
+    "phishing": {
+      "precision": 0.9927148060852796,
+      "recall": 0.9834430057312672,
+      "f1-score": 0.9880571550437194,
+      "support": 4711.0
+    },
+    "accuracy": 0.9890902006623806,
+    "macro avg": {
+      "precision": 0.9893918734837901,
+      "recall": 0.9886611968350305,
+      "f1-score": 0.9890079571166239,
+      "support": 10266.0
+    },
+    "weighted avg": {
+      "precision": 0.9891186847914408,
+      "recall": 0.9890902006623806,
+      "f1-score": 0.9890861255317351,
+      "support": 10266.0
+    }
+  },
+  "dataset": {
+    "source_files": [
+      "external_test.csv",
+      "ceas_08_test.csv",
+      "nazario_test.csv"
+    ],
+    "raw_rows": 59369,
+    "null_rows_removed": 16,
+    "exact_duplicates_removed": 1150,
+    "clean_text_duplicates_removed": 6870,
+    "empty_after_clean_removed": 3,
+    "truncated_over_max_length": 339,
+    "final_rows": 51330,
+    "class_balance": {
+      "0": 27775,
+      "1": 23555
+    },
+    "train_rows": 41064,
+    "test_rows": 10266
+  },
+  "best_params": {
+    "tfidf__ngram_range": [
+      1,
+      2
+    ],
+    "tfidf__min_df": 1,
+    "tfidf__max_df": 0.9,
+    "tfidf__sublinear_tf": true,
+    "nb__alpha": 0.01
+  },
+  "cv_scores": {
+    "precision": 0.995319,
+    "f1": 0.982803,
+    "accuracy": 0.984415
+  }
+}

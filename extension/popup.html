@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PhishGuard</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="brand">
+      <img src="icons/icon48.png" alt="PhishGuard icon" class="brand__icon" />
+      <span class="brand__name">PhishGuard</span>
+    </div>
+    <div class="api-status" id="api-status" title="Local FastAPI backend status">
+      <span class="status-dot status-dot--checking" id="status-dot"></span>
+      <span id="status-text">Checking...</span>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card toggle-row">
+      <div>
+        <div class="card__label">Auto-scan Gmail</div>
+        <div class="card__hint" id="toggle-hint">Scanning opened emails</div>
+      </div>
+      <label class="switch" aria-label="Toggle PhishGuard scanning">
+        <input type="checkbox" id="enable-toggle" checked />
+        <span class="slider"></span>
+      </label>
+    </section>
+
+    <section class="card">
+      <div class="card__label">Current email</div>
+      <div id="current-result" class="result-box result-box--muted">
+        Open an email in Gmail to view its scan result.
+      </div>
+    </section>
+
+    <section class="card">
+      <label for="manual-input" class="card__label">Manual text check</label>
+      <textarea
+        id="manual-input"
+        class="manual-input"
+        rows="4"
+        placeholder="Paste suspicious email text here to scan it..."
+      ></textarea>
+      <button type="button" id="manual-scan-btn" class="scan-btn">Check Email</button>
+      <div id="manual-result" class="result-box result-box--hidden"></div>
+    </section>
+  </main>
+
+  <script src="popup.js"></script>
+</body>
+</html>
