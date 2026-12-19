@@ -2,6 +2,7 @@
   "manifest_version": 3,
   "name": "PhishGuard",
   "version": "1.0.0",
+  "author": "Satish Kohale",
   "description": "Detects phishing emails in Gmail using a local TF-IDF + Multinomial Naive Bayes API.",
   "permissions": [
     "storage",

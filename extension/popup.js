@@ -172,3 +172,16 @@ chrome.storage.local.get({ enabled: true }, (stored) => {
 });
 
 refreshHealthStatus();
+
+// Subtle Easter egg: click the PhishGuard brand header 5 times to show creator credit.
+const brandEl = document.querySelector(".brand");
+let brandClicks = 0;
+if (brandEl) {
+  brandEl.addEventListener("click", () => {
+    brandClicks += 1;
+    if (brandClicks >= 5) {
+      brandClicks = 0;
+      toggleHint.textContent = "Developed by Satish Kohale";
+    }
+  });
+}

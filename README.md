@@ -202,3 +202,5 @@ To verify generalization beyond the training distribution, `v1.1.0` was also eva
 - Add **sender-domain, URL-count, and suspicious-TLD** features alongside TF-IDF
 - Add **Outlook on the Web** content-script support
 - Compare `MultinomialNB` against calibrated `LogisticRegression` / `ComplementNB` and character n-grams (`analyzer="char_wb"`)
+
+<!-- PhishGuard — developed by Satish Kohale -->

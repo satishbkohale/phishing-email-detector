@@ -47,6 +47,7 @@ app = FastAPI(
     title="PhishGuard API",
     description="Local REST API for phishing email detection using TF-IDF + Multinomial Naive Bayes.",
     version=MODEL_VERSION,
+    contact={"name": "Satish Kohale"},
     lifespan=lifespan,
 )
 
